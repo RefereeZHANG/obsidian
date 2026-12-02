@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"7ffde5f6ca6149b1","x":-500,"y":-260,"width":725,"height":558,"type":"group","label":"MCP结构"},
+		{"id":"254a1acaac0603c3","type":"text","text":"Host -> 用户发出命令的界面","x":-260,"y":-220,"width":260,"height":60,"color":"2"},
+		{"id":"dadeeffef9fccde4","type":"text","text":"Client：MCP client 客户端","x":-260,"y":-60,"width":260,"height":60,"color":"6"},
+		{"id":"717619fb7d2eea05","x":40,"y":122,"width":165,"height":156,"color":"3","type":"text","text":"数据库MCPserver"},
+		{"id":"1d9cb5819aeae08d","type":"text","text":"github \nMCP server","x":-210,"y":122,"width":160,"height":156,"color":"3"},
+		{"id":"b01d96fff0254829","type":"text","text":"文件系统\nMCP server","x":-480,"y":122,"width":165,"height":156,"color":"3"}
+	],
+	"edges":[
+		{"id":"acf490c8840e5002","fromNode":"254a1acaac0603c3","fromSide":"bottom","toNode":"dadeeffef9fccde4","toSide":"top","color":"5"},
+		{"id":"687dba4c56ddc8df","fromNode":"dadeeffef9fccde4","fromSide":"top","toNode":"254a1acaac0603c3","toSide":"bottom","color":"5"},
+		{"id":"9bdb551cadf19447","fromNode":"dadeeffef9fccde4","fromSide":"bottom","toNode":"1d9cb5819aeae08d","toSide":"top","color":"5"},
+		{"id":"a927340a4abd09cc","fromNode":"dadeeffef9fccde4","fromSide":"bottom","toNode":"717619fb7d2eea05","toSide":"top","color":"5"},
+		{"id":"2d29c6527f5be5b7","fromNode":"dadeeffef9fccde4","fromSide":"bottom","toNode":"b01d96fff0254829","toSide":"top","color":"5"},
+		{"id":"95ef01257df22224","fromNode":"b01d96fff0254829","fromSide":"top","toNode":"dadeeffef9fccde4","toSide":"bottom","color":"5"}
+	]
+}
